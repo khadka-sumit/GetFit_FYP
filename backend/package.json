@@ -1,0 +1,14 @@
+{
+  "name": "@getfit/backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --env-file-if-exists=.env server.js",
+    "start": "node --env-file-if-exists=.env server.js",
+    "check": "node --check server.js && node --check config/database.js && node --check controllers/healthController.js && node --check routes/healthRoutes.js && node --check services/aiService.js"
+  },
+  "dependencies": {
+    "express": "^5.0.0",
+    "mongoose": "^9.0.0"
+  }
+}
